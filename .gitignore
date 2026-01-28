@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+klippy-env/
+
+# Klipper
+klipper/
+printer_data/
+klipper_bin/
+
+# Build artifacts
+*.bin
+*.dist/
+*.build/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Backup files
+*.backup
+*.bak
